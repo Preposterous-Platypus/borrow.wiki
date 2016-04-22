@@ -1,1 +1,1 @@
-[Home](https://github.com/Preposterous-Platypus/Dichotic-Anvil/wiki) | Brought to you by the Preposterous Platypus team. 
+[Home](https://github.com/Preposterous-Platypus/Dichotic-Anvil/wiki) | _Brought to you by the_ **Preposterous Platypus** _team_. 
