@@ -4,7 +4,7 @@ The User model is the main model dealing with everything relating to users, and 
 
 1. [Columns](#columns)
 1. [Hooks](#hooks)
-1. [Contributing](#instance-methods)
+1. [Instance Methods](#instance-methods)
 
 
 ##Columns
