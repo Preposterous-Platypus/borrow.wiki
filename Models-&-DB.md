@@ -10,8 +10,8 @@ All models are exported from `db.js` as properties. Thus, to access the `User` m
 
 The following models are exported from `db.js`:
 * [Item](Item-(model))
-* User
-* Request
-* Friends
+* [User](User-(model))
+* [Request](Request-(model))
+* [Friends](Friends-(model))
 
 In fact, the instance of Sequelize we use is also exported as `db`. For more information about the individual models, view their respective pages above. While you can interact with them directly, it's recommended that you see if any of the controllers has the functionality you require. 
