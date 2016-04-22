@@ -2,6 +2,8 @@ The User model is the main model dealing with everything relating to users, and 
 
  > Requires `bcrypt-nodejs`
 
+## Table of Contents
+
 1. [Columns](#columns)
 1. [Hooks](#hooks)
 1. [Instance Methods](#instance-methods)
