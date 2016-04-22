@@ -1,4 +1,6 @@
-The User model is the main model dealing with everything relating to users, and creates the Postgres `users` table. 
+The User model is the main model dealing with everything relating to users, and creates the Postgres `users` table.
+
+ > Requires `bcrypt-nodejs`
 
 ##Columns
 * `firstName`
