@@ -2,6 +2,11 @@ The User model is the main model dealing with everything relating to users, and 
 
  > Requires `bcrypt-nodejs`
 
+1. [Columns](#columns)
+1. [Hooks](#hooks)
+1. [Contributing](#instance-methods)
+
+
 ##Columns
 * `firstName`
   * Type: `Sequelize.STRING`
