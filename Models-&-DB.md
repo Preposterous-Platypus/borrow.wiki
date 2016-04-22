@@ -9,7 +9,7 @@ All models are exported from `db.js` as properties. Thus, to access the `User` m
 `    var User = require('../db.js').User;`
 
 The following models are exported from `db.js`:
-* Item
+* [Item](Item-(model))
 * User
 * Request
 * Friends
