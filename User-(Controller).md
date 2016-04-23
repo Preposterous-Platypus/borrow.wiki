@@ -8,7 +8,7 @@ The User controller is the primary mechanism to work with the User model, provid
 
 1. [Methods](#Methods)
   1. [filterUser(userObject, currentUser)](#filteruseruserobject-currentuser)
-  1. [sendError(response, errorString)](#senderrorresponse-errorString)
+  1. [sendError(response, errorString)](#senderrorresponse-errorstring)
   1. [createOne(request, response)](#createonerequest-response)
   1. [verifyLogin(request, response)](#verifyloginrequest-response)
   1. [createNewSessionForUser(user, response)](#createnewsessionforuseruser-response)
