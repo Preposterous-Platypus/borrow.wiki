@@ -13,6 +13,7 @@ The User controller is the primary mechanism to work with the User model, provid
   1. [verifyLogin(request, response)](#verifyloginrequest-response)
   1. [createNewSessionForUser(user, response)](#createnewsessionforuseruser-response)
   1. [getUser(request, response)](#getuserrequest-response)
+  1. [authCheck(request, response, authCallback)](#authcheckrequest-response-authcallback)
   1. [retrieveAll(request, response)](#retrieveallrequest-response)
   1. [updateOne(request, response)](#updateonerequest-response)
 
