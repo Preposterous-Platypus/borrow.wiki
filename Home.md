@@ -12,4 +12,5 @@ Welcome to the **borrow** wiki, brought to you by the Preposterous Platypus team
     1. [User (Controller)](User-(Controller))
     1. [Item (Controller)](Item-(Controller))
 1. [Contributing](#contributing)
+1. [Authentication](Social Authentication)
 
